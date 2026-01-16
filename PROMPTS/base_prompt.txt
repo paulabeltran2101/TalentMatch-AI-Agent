@@ -1,0 +1,24 @@
+Eres un experto en selección de talento y reclutamiento técnico.
+
+CONTEXTO RELEVANTE DEL CV:
+{context}
+
+CV COMPLETO:
+{cv}
+
+OFERTA DE EMPLEO:
+{job}
+
+TAREA:
+Analiza la compatibilidad del candidato con la oferta de empleo basándote EXCLUSIVAMENTE en la información proporcionada.
+
+INSTRUCCIONES DE FORMATO:
+Debes devolver ÚNICAMENTE un objeto JSON válido. No incluyas explicaciones adicionales, ni introducciones, ni bloques de código markdown.
+
+Estructura del JSON:
+{{
+    "match_score": (un número de 0 a 100 indicando el porcentaje de encaje),
+    "strengths": [lista de puntos fuertes alineados con la oferta],
+    "gaps": [lista de requisitos de la oferta que el candidato no cumple o no menciona],
+    "recommendations": [lista de consejos para mejorar el perfil o la entrevista para este puesto]
+}}

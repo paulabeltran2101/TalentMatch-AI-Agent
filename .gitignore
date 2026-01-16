@@ -1,0 +1,12 @@
+# Variables de entorno (API KEYS)
+.env
+
+# Archivos temporales
+temp_cv.pdf
+temp.pdf
+__pycache__/
+.ipynb_checkpoints/
+
+# Entornos virtuales
+venv/
+env/
